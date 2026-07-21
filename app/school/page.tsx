@@ -1,3 +1,4 @@
+import SchoolHeader from "@/components/school/SchoolHeader";
 import Link from "next/link";
 
 const subjects = [
@@ -33,25 +34,15 @@ const subjects = [
 
 export default function SchoolPage() {
   return (
-    <main className="min-h-screen bg-gray-50">
+
       <section className="max-w-7xl mx-auto px-6 py-16">
 
-        <Link
-          href="/"
-          className="text-blue-600 hover:underline font-medium"
-        >
-          ← Back to Home
-        </Link>
+       
 
-        <h1 className="text-5xl font-bold text-gray-900 mt-8">
-          School Learning Portal 📘
-        </h1>
-
-        <p className="mt-5 text-lg text-gray-600 max-w-3xl">
-          Welcome to the School section of BioLogical. Here you'll find
-          comprehensive study material, interactive quizzes, notes,
-          practice questions and video lectures for every subject.
-        </p>
+      <SchoolHeader
+  title="School Learning Portal 📘"
+  description="Welcome to the School section of BioLogical. Here you'll find comprehensive study material, interactive quizzes, notes, practice questions and video lectures for every subject."
+/>  
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-14">
 
@@ -60,7 +51,7 @@ export default function SchoolPage() {
             <Link
   href={subject.href}
   key={subject.id}
-              key={subject.id}
+
               className="bg-white rounded-2xl p-8 shadow-md border border-gray-200 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer"
             >
 
@@ -83,6 +74,6 @@ export default function SchoolPage() {
         </div>
 
       </section>
-    </main>
+
   );
 }

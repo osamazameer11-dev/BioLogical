@@ -1,26 +1,11 @@
-import Link from "next/link";
-
+import SchoolHeader from "@/components/school/SchoolHeader";
 export default function ChemistryPage() {
   return (
-    <main className="min-h-screen bg-gray-50">
-      <section className="max-w-7xl mx-auto px-6 py-16">
-        <Link
-          href="/school"
-          className="text-blue-600 hover:underline font-medium"
-        >
-          ← Back to School
-        </Link>
-
-        <h1 className="text-5xl font-bold text-gray-900 mt-8">
-          Chemistry 🧪
-        </h1>
-
-        <p className="mt-5 text-lg text-gray-600 max-w-3xl">
-          Welcome to the Chemistry section of BioLogical.
-          Soon you'll find reactions, mechanisms,
-          MCQs and study material here.
-        </p>
-      </section>
-    </main>
+    <>
+  <SchoolHeader
+  title="Chemistry 🧪"
+  description="Welcome to the Chemistry section of BioLogical. Soon this page will contain notes, reaction mechanisms, MCQs, PYQs, quizzes, animations and video lectures."
+/>   
+    </>
   );
 }
