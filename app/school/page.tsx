@@ -1,5 +1,5 @@
+import SubjectCard from "@/components/school/SubjectCard";
 import SchoolHeader from "@/components/school/SchoolHeader";
-import Link from "next/link";
 
 const subjects = [
  {
@@ -48,26 +48,13 @@ export default function SchoolPage() {
 
           {subjects.map((subject) => (
 
-            <Link
-  href={subject.href}
+        <SubjectCard
   key={subject.id}
-
-              className="bg-white rounded-2xl p-8 shadow-md border border-gray-200 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer"
-            >
-
-              <div className="text-5xl">
-                {subject.icon}
-              </div>
-
-              <h2 className="text-3xl font-bold mt-5 text-gray-900">
-                {subject.title}
-              </h2>
-
-              <p className="mt-3 text-gray-600">
-                {subject.description}
-              </p>
-
-            </Link>
+  title={subject.title}
+  description={subject.description}
+  icon={subject.icon}
+  href={subject.href}
+/>   
 
           ))}
 
